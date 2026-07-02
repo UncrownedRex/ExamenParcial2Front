@@ -1,0 +1,23 @@
+<section class="buscador">
+  <div class="buscador__caja">
+    <input
+      type="text"
+      class="buscador__input"
+      placeholder="Buscar objetos del reino..."
+      [(ngModel)]="terminoBusqueda"
+      (ngModelChange)="onBusquedaInput()"
+    />
+  </div>
+
+  <div class="buscador__categorias">
+    <button
+      *ngFor="let categoria of categorias"
+      type="button"
+      class="buscador__categoria"
+      [class.buscador__categoria--activa]="categoria === categoriaSeleccionada"
+      (click)="seleccionarCategoria(categoria)"
+    >
+      {{ categoria }}
+    </button>
+  </div>
+</section>

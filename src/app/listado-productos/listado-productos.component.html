@@ -1,0 +1,30 @@
+<section class="listado">
+  <div class="listado__grid" *ngIf="productos.length; else sinResultados">
+    <article class="tarjeta" *ngFor="let producto of productos">
+      <div class="tarjeta__pergamino">
+        <h3 class="tarjeta__nombre">{{ producto.nombre }}</h3>
+
+        <div class="tarjeta__imagen-cont">
+          <img
+            [src]="producto.imagen"
+            [alt]="producto.nombre"
+            class="tarjeta__imagen"
+          />
+        </div>
+
+        <p class="tarjeta__descripcion">{{ producto.descripcion }}</p>
+
+        <div class="tarjeta__precio">
+          <img src="assets/img/Moneda.png" alt="Moneda" class="tarjeta__moneda" />
+          <span>{{ producto.precio }}</span>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <ng-template #sinResultados>
+    <p class="listado__vacio">
+      No se encontraron objetos con ese nombre en el reino.
+    </p>
+  </ng-template>
+</section>

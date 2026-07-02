@@ -1,0 +1,18 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-shell__mensaje {
+  text-align: center;
+  font-family: 'MiFuentePersonalizada', 'Trebuchet MS', sans-serif;
+  font-size: 18px;
+  color: #4a2f1f;
+  padding: 40px 20px;
+  margin: 0;
+}
+
+.app-shell__mensaje--error {
+  color: #a32d2d;
+}

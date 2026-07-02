@@ -1,0 +1,17 @@
+.contenedor-prueba {
+  text-align: center;
+  margin-top: 50px;
+  font-family: sans-serif;
+}
+
+.texto-fuente-nueva {
+  font-family: 'MiFuentePersonalizada', sans-serif; 
+  font-size: 24px;
+  color: #3f51b5;
+  margin-bottom: 20px;
+}
+
+.texto-comun {
+  font-size: 16px;
+  color: #666;
+}

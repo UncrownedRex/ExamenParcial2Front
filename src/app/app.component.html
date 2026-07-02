@@ -1,0 +1,20 @@
+<div class="app-shell">
+  <app-cabecera></app-cabecera>
+
+  <app-buscador
+    [categorias]="categoriasDisponibles"
+    (busquedaCambio)="onBusquedaCambio($event)"
+    (categoriaCambio)="onCategoriaCambio($event)"
+  ></app-buscador>
+
+  <p *ngIf="cargando" class="app-shell__mensaje">Cargando objetos del reino...</p>
+
+  <p *ngIf="error" class="app-shell__mensaje app-shell__mensaje--error">
+    No se pudo conectar con el API. Verifica que el backend esté corriendo.
+  </p>
+
+  <app-listado-productos
+    *ngIf="!cargando && !error"
+    [productos]="productosFiltrados"
+  ></app-listado-productos>
+</div>

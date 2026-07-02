@@ -1,0 +1,15 @@
+<header class="cabecera">
+  <div class="cabecera__marca">
+    <h1 class="cabecera__titulo">Castle <span>Store</span></h1>
+  </div>
+
+  <nav class="cabecera__nav">
+    <a
+      *ngFor="let opcion of opciones"
+      class="cabecera__link"
+      href="#"
+    >
+      {{ opcion }}
+    </a>
+  </nav>
+</header>
